@@ -83,8 +83,7 @@ Attributes:
 ---
 
 ## ERD
-[EventHive ERD](https://lucid.app/lucidchart/5c74c224-e649-47a3-8c05-4c12da773af9/edit?viewport_loc=-22%2C-1978%2C3072%2C1300%2C0_0&invitationId=inv_437f79ca-fffc-450a-aa04-2a28e610de13)
-
+[EventHive ERD](https://lucid.app/lucidchart/5c74c224-e649-47a3-8c05-4c12da773af9/view)
 
 ![alt text](image.png)
 
